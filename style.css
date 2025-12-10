@@ -1,0 +1,98 @@
+body{
+    background-image: linear-gradient(to top left,#1e125e,#74098a,#de378c);
+    background-repeat: no-repeat;
+   height: 630px;
+   color: white;
+  margin: 0;
+  font-weight: bold;
+
+}
+img{
+    vertical-align: -40px;
+    margin-left: 70px;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+    margin-left: 700px;
+    margin-top: -80px;
+}
+ul li:hover{
+    color: goldenrod;
+    text-shadow: 2px 2px 8px white;
+}
+
+#sing-up{
+    border-radius: 10px;
+    background-color:white;
+    color:purple;
+    font-weight: bold;
+    padding: 4px 10px;
+    border: none;
+}
+
+#sing-up:hover{
+    border-radius: 10px;
+    background-color:goldenrod;
+    color:purple;
+    font-weight: bold;
+    padding: 4px 10px;
+    border: none;
+    box-shadow: 3px 4px 10px white;
+}
+
+#a{
+    margin-top: -10px;
+    margin-right: -90px;
+   
+}
+
+#head{
+   margin-left: 1130px;
+   margin-top: -400px;
+   font-size: 60px;
+    
+}
+#studio{
+     
+      font-size: 50px;
+     font-weight: normal;
+      margin-top: -40px;
+      font-family: "Quicksand", sans-serif;
+
+}
+
+ 
+p{
+    text-align-last: right ;
+    margin-right: 100px;
+    margin-top: -10px;
+    font-weight: normal;
+   
+}
+#now{
+    padding: 20px 40px;
+   margin-left: 1060px;
+   border: none;
+   background-color: #880fa0;
+   color: white;
+   font-weight: bold;
+
+}
+#now:hover{
+    padding: 20px 40px;
+   margin-left: 1060px;
+   border: none;
+   background-color:goldenrod;
+   color: white;
+   font-weight: bold;
+   box-shadow: 4px 8px 15px white;
+
+}
+h5{
+    text-align: center;
+    font-weight: normal;
+    font-size: 16px;
+    margin-top: 50px;
+}
